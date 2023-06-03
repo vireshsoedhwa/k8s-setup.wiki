@@ -17,5 +17,5 @@ flux bootstrap github \
 ```
 
 ```
-sops --encrypt --encrypted-regex '^(data|stringData)$' --age <age privatekey> -i test.yaml
+sops -e --encrypted-regex '^(data|stringData)$' --age <age privatekey> -i test.yaml
 ```

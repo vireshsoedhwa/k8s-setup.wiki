@@ -5,3 +5,13 @@ kubectl create secret generic sopstest --from-literal=sops=hello -o yaml --dry-r
 ```
 cat age.agekey | kubectl create secret generic sops-age --namespace=flux-system --from-file=age.agekey=/dev/stdin
 ```
+
+```
+flux bootstrap github \
+  --components-extra=image-reflector-controller,image-automation-controller \
+  --owner=$GITHUB_USER \
+  --repository=fleet-infra \
+  --branch=main \
+  --path=./clusters/tankk8s \
+  --personal
+```

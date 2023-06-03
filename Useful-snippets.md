@@ -15,3 +15,7 @@ flux bootstrap github \
   --path=./clusters/tankk8s \
   --personal
 ```
+
+```
+sops --encrypt --encrypted-regex '^(data|stringData)$' --age <age privatekey> -i test.yaml
+```

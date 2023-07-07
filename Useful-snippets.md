@@ -14,7 +14,8 @@ flux bootstrap github \
   --branch=main \
   --path=clusters/tankk8s \
   --read-write-key \
-  --personal
+  --personal \
+  --interval 24h 
 ```
 
 ```

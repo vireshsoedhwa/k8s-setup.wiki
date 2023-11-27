@@ -8,6 +8,7 @@ cat age.agekey | kubectl create secret generic sops-age --namespace=flux-system 
 
 ```
 flux bootstrap github \
+  --components source-controller,kustomize-controller,helm-controller,notification-controller \
   --components-extra=image-reflector-controller,image-automation-controller \
   --owner=$GITHUB_USER \
   --repository=fleet-infra \
